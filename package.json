@@ -1,0 +1,32 @@
+{
+  "name": "workflow-editor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A draggable workflow editor as a hero scene: branching automation with live connections, light comets and a run log.",
+  "keywords": [
+    "workflow",
+    "automation",
+    "node-editor",
+    "gsap",
+    "svg",
+    "hero",
+    "typescript"
+  ],
+  "author": "Irina Grigoreva",
+  "license": "MIT",
+  "homepage": "https://irina-grigoreva.dev",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0"
+  },
+  "devDependencies": {
+    "sass": "^1.93.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12"
+  }
+}
